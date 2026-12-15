@@ -1,10 +1,10 @@
 # KDP 竞品致命差评与痛点挖掘战报
 
-> **更新时间**: 2026-12-14 18:36:17 UTC
+> **更新时间**: 2026-12-15 22:41:56 UTC
 
 ---
 
-## 🎯 目标竞品: `1394401876` (BSR: #2986)
+## 🎯 目标竞品: `1394401876` (BSR: #2754)
 
 **标题**: 2026/2027 ASVAB For Dummies: Book + 7 Practice Tests, Flashc
 
@@ -31,7 +31,7 @@
 
 ---
 
-## 🎯 目标竞品: `B0GRMNSB6V` (BSR: #13505)
+## 🎯 目标竞品: `B0GRMNSB6V` (BSR: #12453)
 
 **标题**: ASVAB Study Guide & Test Prep [2 in 1]: The Ultimate All-in-
 
